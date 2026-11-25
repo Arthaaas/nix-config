@@ -8,8 +8,6 @@
       ...
     }:
     {
-      imports = [ inputs.openlogi.nixosModules.default ];
-
       options.my.packages.desktopApps.enable = lib.mkEnableOption "desktop application packages";
 
       config = lib.mkIf config.my.packages.desktopApps.enable {
@@ -18,7 +16,6 @@
           binfmt = true;
         };
 
-        programs.openlogi.enable = true;
         services.ratbagd.enable = true;
 
         # Keep folder opening consistent across xdg-open and desktop applications.

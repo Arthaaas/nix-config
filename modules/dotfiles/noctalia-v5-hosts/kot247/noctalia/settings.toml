@@ -1,10 +1,13 @@
-config_version = 16
+config_version = 20
 
 [bar.default]
 center = [ "clock", "ram", "cpu" ]
 
 [battery.device."/org/freedesktop/UPower/devices/battery_hidpp_battery_0"]
 warning_threshold = 10
+
+[lockscreen]
+transition = [ "crt" ]
 
 [lockscreen_widgets]
 enabled = true

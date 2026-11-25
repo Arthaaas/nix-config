@@ -18,10 +18,13 @@
           gnumake
           python3
           nodejs
-          (with dotnetCorePackages; combinePackages [
-            sdk_8_0
-            sdk_10_0
-          ])
+          (
+            with dotnetCorePackages;
+            combinePackages [
+              sdk_8_0
+              sdk_10_0
+            ]
+          )
           powershell
           stylua
           lua-language-server
@@ -31,6 +34,7 @@
           postman
           antigravity-cli
           inputs.llm-agents.packages.${pkgs.stdenv.hostPlatform.system}.codex
+          inputs.llm-agents.packages.${pkgs.stdenv.hostPlatform.system}.chatgpt
           claude-code
           devenv
           docker
