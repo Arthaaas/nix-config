@@ -93,6 +93,10 @@ let
     "Mod+Shift+F".fullscreen-window = { };
     "Mod+Ctrl+F".maximize-window-to-edges = { };
 
+    # ELECOM HUGE PLUS (Fn1 / Fn2)
+    "Ctrl+Shift+F1".toggle-overview = { };
+    "Ctrl+Shift+F2".maximize-column = { };
+
     "Mod+Space".toggle-overview = { };
     "Mod+Shift+Space".toggle-window-floating = { };
 
